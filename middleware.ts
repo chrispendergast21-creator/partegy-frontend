@@ -1,16 +1,17 @@
 import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
 import { AUTH_COOKIE_NAME, getSitePassword, hashPassword, safeEqual } from './lib/auth';
+import { INDEXABLE_PATHS } from './lib/site';
 
 // Pages anyone can open (matched exactly).
-const PUBLIC_PAGES = ['/', '/contact', '/privacy', '/terms', '/login'];
+const PUBLIC_PAGES = [...INDEXABLE_PATHS, '/login'];
 
 // API routes anyone can call (matched by prefix).
 const PUBLIC_API_PREFIXES = ['/api/auth', '/api/send-lead'];
 
-// Marketing pages that may be indexed by search engines. Every other page
-// route (app screens, login, signup, etc.) is sent with X-Robots-Tag: noindex.
-const INDEXABLE_PAGES = ['/', '/contact', '/privacy', '/terms'];
+// Marketing pages in INDEXABLE_PATHS (lib/site.ts) may be indexed by search engines.
+// Every other page route (app screens, login, signup, etc.) is sent with X-Robots-Tag: noindex.
+const INDEXABLE_PAGES = INDEXABLE_PATHS;
 
 function next(pathname: string) {
   const response = NextResponse.next();
