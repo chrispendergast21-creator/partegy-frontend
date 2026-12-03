@@ -1,9 +1,18 @@
 'use client';
 
-import { useState } from 'react';
+import { Suspense, useState } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 
+// useSearchParams must sit inside a Suspense boundary (required since Next.js 14.1).
 export default function LoginPage() {
+  return (
+    <Suspense fallback={<div className="min-h-screen bg-slate-950" />}>
+      <LoginForm />
+    </Suspense>
+  );
+}
+
+function LoginForm() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const [password, setPassword] = useState('');
@@ -22,7 +31,9 @@ export default function LoginPage() {
     });
 
     if (response.ok) {
-      const from = searchParams.get('from') || '/home';
+      // Only follow same-site paths, so the login page can't be used to redirect elsewhere.
+      const requested = searchParams.get('from');
+      const from = requested && requested.startsWith('/') && !requested.startsWith('//') ? requested : '/home';
       router.push(from);
     } else {
       setError('Incorrect password');
@@ -78,7 +89,7 @@ export default function LoginPage() {
         </div>
 
         <p className="text-center text-slate-500 text-sm mt-6">
-          <a href="/landing" className="hover:text-slate-300 transition-colors">
+          <a href="/" className="hover:text-slate-300 transition-colors">
             Back to landing page
           </a>
         </p>

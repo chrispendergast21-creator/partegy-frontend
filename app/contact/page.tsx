@@ -65,7 +65,7 @@ export default function ContactPage() {
         <div className="max-w-7xl mx-auto px-8 py-6">
           <div className="flex items-center space-x-4">
             <button
-              onClick={() => router.push('/landing')}
+              onClick={() => router.push('/')}
               className="p-2 text-gray-300 hover:bg-white/10 rounded-lg transition-colors"
             >
               <ArrowLeft className="w-6 h-6" />
@@ -235,19 +235,8 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <h3 className="text-lg font-semibold text-white mb-1">Email</h3>
-                    <p className="text-slate-300">contact@partegy.com</p>
+                    <p className="text-slate-300">contact@partegy.co</p>
                     <p className="text-slate-400 text-sm">We typically respond within 24 hours</p>
-                  </div>
-                </div>
-
-                <div className="flex items-start space-x-4">
-                  <div className="w-12 h-12 bg-emerald-600/20 rounded-lg flex items-center justify-center">
-                    <Phone className="w-6 h-6 text-emerald-400" />
-                  </div>
-                  <div>
-                    <h3 className="text-lg font-semibold text-white mb-1">Phone</h3>
-                    <p className="text-slate-300">+1 (555) 123-PART</p>
-                    <p className="text-slate-400 text-sm">Monday - Friday, 9 AM - 6 PM EST</p>
                   </div>
                 </div>
 

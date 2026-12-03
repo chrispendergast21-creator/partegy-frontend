@@ -604,7 +604,7 @@ export default function PartnershipDetailPage() {
               <div className="bg-gray-100 border border-gray-200 rounded-xl p-6">
                 <h3 className="text-gray-900 font-bold text-lg mb-4">Useful Links</h3>
                 <div className="space-y-3">
-                  <a href="https://partegy.co/landing" target="_blank" rel="noopener noreferrer" className="flex items-center justify-between p-3 bg-gray-200/50 rounded-lg hover:bg-gray-200 transition-colors group">
+                  <a href="https://www.partegy.co/" target="_blank" rel="noopener noreferrer" className="flex items-center justify-between p-3 bg-gray-200/50 rounded-lg hover:bg-gray-200 transition-colors group">
                     <span className="text-gray-600 text-sm group-hover:text-gray-900">Partegy Landing Page</span>
                     <ArrowLeft className="w-4 h-4 text-gray-400 rotate-180 group-hover:text-blue-400" />
                   </a>

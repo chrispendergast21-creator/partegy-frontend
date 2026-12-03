@@ -1,12 +1,32 @@
 import type { Metadata, Viewport } from 'next'
 import { Inter } from 'next/font/google'
 import './globals.css'
+import { SITE_URL, SITE_NAME, SITE_DESCRIPTION } from '../lib/site'
 
 const inter = Inter({ subsets: ['latin'] })
 
+const OG_TITLE = 'Partegy | Partnership Governance & Intelligence Platform'
+
 export const metadata: Metadata = {
-  title: 'Partegy | Partnership Governance Platform',
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: 'Partegy | Partnership Governance Platform',
+    template: '%s | Partegy',
+  },
   description: 'Govern strategic partnerships using proprietary health scoring, behavioral intelligence, and executive-level ecosystem visibility.',
+  openGraph: {
+    type: 'website',
+    siteName: SITE_NAME,
+    title: OG_TITLE,
+    description: SITE_DESCRIPTION,
+    images: [{ url: '/portfolio-view.png', width: 2560, height: 1800, alt: 'Partegy executive portfolio dashboard' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: OG_TITLE,
+    description: SITE_DESCRIPTION,
+    images: ['/portfolio-view.png'],
+  },
   icons: {
     icon: '/favicon.ico',
     apple: '/apple-touch-icon.png',

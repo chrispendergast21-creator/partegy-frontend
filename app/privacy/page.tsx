@@ -13,7 +13,7 @@ export default function PrivacyPolicyPage() {
         <div className="max-w-7xl mx-auto px-8 py-6">
           <div className="flex items-center space-x-4">
             <button
-              onClick={() => router.push('/landing')}
+              onClick={() => router.push('/')}
               className="p-2 text-gray-300 hover:bg-white/10 rounded-lg transition-colors"
             >
               <ArrowLeft className="w-6 h-6" />
@@ -64,7 +64,7 @@ export default function PrivacyPolicyPage() {
           <div>
             <h2 className="text-2xl font-bold text-white mb-4">Contact Us</h2>
             <p className="leading-relaxed">
-              If you have any questions about this Privacy Policy, please contact us at privacy@partegy.com or through our contact page.
+              If you have any questions about this Privacy Policy, please contact us at privacy@partegy.co or through our contact page.
             </p>
           </div>
 

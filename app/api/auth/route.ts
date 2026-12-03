@@ -1,14 +1,13 @@
 import { NextRequest, NextResponse } from 'next/server';
-
-const PASSWORD = 'partegy2026';
-const COOKIE_NAME = 'partegy_auth';
+import { AUTH_COOKIE_NAME, getSitePassword, hashPassword, safeEqual } from '../../../lib/auth';
 
 export async function POST(request: NextRequest) {
   const { password } = await request.json();
+  const sitePassword = getSitePassword();
 
-  if (password === PASSWORD) {
+  if (sitePassword && typeof password === 'string' && safeEqual(password, sitePassword)) {
     const response = NextResponse.json({ success: true });
-    response.cookies.set(COOKIE_NAME, PASSWORD, {
+    response.cookies.set(AUTH_COOKIE_NAME, await hashPassword(sitePassword), {
       httpOnly: true,
       secure: process.env.NODE_ENV === 'production',
       sameSite: 'lax',
@@ -23,6 +22,6 @@ export async function POST(request: NextRequest) {
 
 export async function DELETE() {
   const response = NextResponse.json({ success: true });
-  response.cookies.delete('partegy_auth');
+  response.cookies.delete(AUTH_COOKIE_NAME);
   return response;
 }
