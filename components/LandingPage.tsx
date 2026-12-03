@@ -477,7 +477,6 @@ export default function LandingPage() {
               <a href="#intelligence" className="hover:text-gray-600 transition-colors">Partnership Intelligence</a>
               <a href="/partnership-governance" className="hover:text-gray-600 transition-colors">What is partnership governance?</a>
               <a href="/glossary" className="hover:text-gray-600 transition-colors">Glossary</a>
-              <a href="/templates/partnership-scorecard" className="hover:text-gray-600 transition-colors">Scorecard template</a>
               <a href="/about" className="hover:text-gray-600 transition-colors">About</a>
               <a href="/contact" className="hover:text-gray-600 transition-colors">Contact</a>
               <a href="/privacy" className="hover:text-gray-600 transition-colors">Privacy</a>

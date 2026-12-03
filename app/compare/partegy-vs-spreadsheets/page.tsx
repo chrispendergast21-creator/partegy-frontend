@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import { ContentPage, Answer, H2, P, Bullets, Faq, faqLd, RelatedLinks } from '../../../components/ContentPage';
 import { CompareTable } from '../../../components/CompareTable';
 import { SITE_URL } from '../../../lib/site';
@@ -19,7 +18,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: 'Can I manage strategic partnerships in a spreadsheet?',
-    a: 'Yes, especially if you have only a few partnerships and one person maintains the sheet. Our free partnership scorecard template is a good place to start. Spreadsheets get harder to keep consistent and current as the number of partnerships, contributors, and joint initiatives grows.',
+    a: 'Yes, especially if you have only a few partnerships and one person maintains the sheet. Spreadsheets get harder to keep consistent and current as the number of partnerships, contributors, and joint initiatives grows.',
   },
   {
     q: 'When should I move from spreadsheets to a partnership governance platform?',
@@ -78,11 +77,6 @@ export default function PartegyVsSpreadsheetsPage() {
           'Leadership reviews partnerships informally rather than as a portfolio',
         ]}
       />
-      <P>
-        If that&rsquo;s you, start with our free{' '}
-        <Link href="/templates/partnership-scorecard" className="underline">partnership scorecard template</Link>. It uses
-        the same six dimensions Partegy uses, so the work carries over if you outgrow it.
-      </P>
 
       <H2>When spreadsheets stop working</H2>
       <Bullets
@@ -110,7 +104,7 @@ export default function PartegyVsSpreadsheetsPage() {
       <H2>Related</H2>
       <RelatedLinks
         links={[
-          { href: '/templates/partnership-scorecard', label: 'Free partnership scorecard template' },
+          { href: '/glossary/partnership-health-score', label: 'What is a partnership health score?' },
           { href: '/compare/partnership-governance-vs-prm', label: 'Partnership governance vs. PRM' },
           { href: '/glossary/partnership-portfolio-management', label: 'What is partnership portfolio management?' },
           { href: '/partnership-governance', label: 'Guide: What is partnership governance?' },

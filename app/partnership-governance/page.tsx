@@ -430,7 +430,7 @@ export default function PartnershipGovernancePage() {
             <H2 id="related">Related resources</H2>
             <RelatedLinks
               links={[
-                { href: '/templates/partnership-scorecard', label: 'Free partnership scorecard template', desc: 'Score any partnership across the six dimensions.' },
+                { href: '/glossary/partnership-health-score', label: 'What is a partnership health score?' },
                 { href: '/glossary/joint-business-plan', label: 'What is a joint business plan?' },
                 { href: '/compare/partnership-governance-vs-prm', label: 'Partnership governance vs. PRM' },
                 { href: '/glossary', label: 'Partnership glossary' },

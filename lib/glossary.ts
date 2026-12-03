@@ -48,7 +48,7 @@ export const GLOSSARY: GlossaryTerm[] = [
     faqs: [
       {
         q: 'How is a partnership health score calculated?',
-        a: 'Each dimension is rated on a consistent scale, such as 1 to 5, using agreed criteria. The dimension scores are then averaged, or weighted if some dimensions matter more for a given partnership, to give an overall score.',
+        a: 'Each dimension is assessed against consistent criteria, and the results are combined into an overall view of the relationship. The specific criteria and weighting vary by framework; what matters most is applying the same method to every partnership so the scores can be compared.',
       },
       {
         q: 'How often should partnership health be scored?',

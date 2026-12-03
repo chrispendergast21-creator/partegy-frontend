@@ -15,7 +15,6 @@ Partegy is for CEOs, CROs, CFOs, partnership executives, and partnership and all
 - [What is partnership governance?](https://www.partegy.co/partnership-governance): definition, framework elements, how to measure partnership health, how to put governance in place, and FAQ
 - [Partnership governance vs. PRM](https://www.partegy.co/compare/partnership-governance-vs-prm): how governance differs from partner relationship management software
 - [Partegy vs. spreadsheets](https://www.partegy.co/compare/partegy-vs-spreadsheets): when a spreadsheet is enough and when it stops working
-- [Partnership scorecard template](https://www.partegy.co/templates/partnership-scorecard): free six-dimension scorecard with a 1–5 rubric and a downloadable CSV
 
 ## Glossary
 
