@@ -108,7 +108,7 @@ export default function AboutPage() {
         links={[
           { href: '/partnership-governance', label: 'What is partnership governance?', desc: 'A practical guide to governing strategic partnerships.' },
           { href: '/glossary', label: 'Partnership glossary', desc: 'Plain-language definitions of key partnership terms.' },
-          { href: '/compare/partegy-vs-spreadsheets', label: 'Partegy vs. spreadsheets', desc: 'When a spreadsheet is enough, and when it stops working.' },
+          { href: '/templates/partnership-scorecard', label: 'Partnership scorecard template', desc: 'A free six-dimension scorecard you can use today.' },
           { href: '/compare/partnership-governance-vs-prm', label: 'Partnership governance vs. PRM', desc: 'How governance differs from partner relationship management.' },
         ]}
       />

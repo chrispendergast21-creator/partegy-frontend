@@ -112,7 +112,7 @@ export default function GovernanceVsPrmPage() {
           { href: '/glossary/partner-relationship-management', label: 'What is PRM?' },
           { href: '/glossary/partnership-health-score', label: 'What is a partnership health score?' },
           { href: '/compare/partegy-vs-spreadsheets', label: 'Partegy vs. spreadsheets' },
-          { href: '/glossary/joint-business-plan', label: 'What is a joint business plan?' },
+          { href: '/templates/partnership-scorecard', label: 'Free partnership scorecard template' },
         ]}
       />
     </ContentPage>

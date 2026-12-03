@@ -22,6 +22,7 @@ export const RESOURCE_PATHS = [
   ...GLOSSARY_SLUGS.map((slug) => `/glossary/${slug}`),
   '/compare/partnership-governance-vs-prm',
   '/compare/partegy-vs-spreadsheets',
+  '/templates/partnership-scorecard',
 ];
 
 // Public marketing pages: the only routes that should be indexed and listed in the sitemap.
