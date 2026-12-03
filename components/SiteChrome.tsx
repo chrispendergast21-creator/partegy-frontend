@@ -14,7 +14,7 @@ export function SiteHeader({ cta = 'access' }: { cta?: 'access' | 'home' }) {
           <img src="/partegy-logo.png" alt="Partegy" className="h-10 w-auto" />
         </Link>
         <nav className="hidden md:flex items-center space-x-8 text-sm font-medium text-gray-600">
-          <Link href="/#platform" className="hover:text-gray-900 transition-colors">Platform</Link>
+          <Link href="/platform" className="hover:text-gray-900 transition-colors">Platform</Link>
           <Link href="/#why-partegy" className="hover:text-gray-900 transition-colors">Why Partegy</Link>
           <Link href="/#intelligence" className="hover:text-gray-900 transition-colors">Partnership Intelligence</Link>
         </nav>
@@ -46,6 +46,7 @@ export function SiteFooter() {
         <p className="text-xs text-gray-400">© 2026 Partegy, Inc.</p>
         <div className="flex flex-wrap gap-x-8 gap-y-2 text-sm text-gray-400">
           <Link href="/" className="hover:text-gray-600 transition-colors">Home</Link>
+          <Link href="/platform" className="hover:text-gray-600 transition-colors">Platform</Link>
           <Link href="/partnership-governance" className="hover:text-gray-600 transition-colors">What is partnership governance?</Link>
           <Link href="/glossary" className="hover:text-gray-600 transition-colors">Glossary</Link>
           <Link href="/templates/partnership-scorecard" className="hover:text-gray-600 transition-colors">Scorecard template</Link>

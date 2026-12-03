@@ -10,6 +10,16 @@ Partegy is for CEOs, CROs, CFOs, partnership executives, and partnership and all
 - [About Partegy](https://www.partegy.co/about): what the company does and who it is for
 - [Contact](https://www.partegy.co/contact): request early access or a live session
 
+## Platform
+
+- [Platform overview](https://www.partegy.co/platform): features and solutions by role
+- [Partnership health scoring](https://www.partegy.co/platform/partnership-health-scoring): health scored across six dimensions
+- [Joint business planning](https://www.partegy.co/platform/joint-business-planning): joint business plans connected to execution
+- [Partnership risk intelligence](https://www.partegy.co/platform/partnership-risk-intelligence): AI-driven risk alerts and recommendations
+- [Partnership portfolio management](https://www.partegy.co/platform/partnership-portfolio-management): executive view of the whole partnership portfolio
+- [For CEOs, CROs, and CFOs](https://www.partegy.co/solutions/executives)
+- [For partnership and alliance teams](https://www.partegy.co/solutions/alliance-teams)
+
 ## Guides
 
 - [What is partnership governance?](https://www.partegy.co/partnership-governance): definition, framework elements, how to measure partnership health, how to put governance in place, and FAQ

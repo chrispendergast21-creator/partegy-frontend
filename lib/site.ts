@@ -15,6 +15,17 @@ export const GLOSSARY_SLUGS = [
   'strategic-partnership',
 ];
 
+// Product feature and role pages (content lives in lib/platform.ts).
+export const PRODUCT_PATHS = [
+  '/platform',
+  '/platform/partnership-health-scoring',
+  '/platform/joint-business-planning',
+  '/platform/partnership-risk-intelligence',
+  '/platform/partnership-portfolio-management',
+  '/solutions/executives',
+  '/solutions/alliance-teams',
+];
+
 // Guides, glossary, comparisons and templates.
 export const RESOURCE_PATHS = [
   '/partnership-governance',
@@ -26,4 +37,4 @@ export const RESOURCE_PATHS = [
 ];
 
 // Public marketing pages: the only routes that should be indexed and listed in the sitemap.
-export const INDEXABLE_PATHS = ['/', ...RESOURCE_PATHS, '/about', '/contact', '/privacy', '/terms'];
+export const INDEXABLE_PATHS = ['/', ...PRODUCT_PATHS, ...RESOURCE_PATHS, '/about', '/contact', '/privacy', '/terms'];

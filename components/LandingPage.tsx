@@ -475,6 +475,9 @@ export default function LandingPage() {
             <div className="flex flex-wrap gap-x-8 gap-y-2 text-sm text-gray-400">
               <a href="#platform" className="hover:text-gray-600 transition-colors">Platform</a>
               <a href="#intelligence" className="hover:text-gray-600 transition-colors">Partnership Intelligence</a>
+              <a href="/platform/partnership-health-scoring" className="hover:text-gray-600 transition-colors">Health scoring</a>
+              <a href="/platform/joint-business-planning" className="hover:text-gray-600 transition-colors">Joint business planning</a>
+              <a href="/platform/partnership-portfolio-management" className="hover:text-gray-600 transition-colors">Portfolio management</a>
               <a href="/partnership-governance" className="hover:text-gray-600 transition-colors">What is partnership governance?</a>
               <a href="/glossary" className="hover:text-gray-600 transition-colors">Glossary</a>
               <a href="/templates/partnership-scorecard" className="hover:text-gray-600 transition-colors">Scorecard template</a>
