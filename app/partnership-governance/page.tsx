@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { SITE_URL } from '../../lib/site';
+import { SiteHeader, SiteFooter } from '../../components/SiteChrome';
+import { RelatedLinks } from '../../components/ContentPage';
 
 const PATH = '/partnership-governance';
 const TITLE = 'What Is Partnership Governance? A Practical Guide';
@@ -222,26 +224,7 @@ export default function PartnershipGovernancePage() {
     <div className="min-h-screen bg-white" style={{ fontFamily: 'Inter, system-ui, sans-serif' }}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
-      {/* NAVIGATION */}
-      <header className="sticky top-0 z-50 bg-white border-b border-gray-100">
-        <div className="max-w-6xl mx-auto px-6 sm:px-8 py-4 flex items-center justify-between">
-          <Link href="/" aria-label="Partegy home">
-            <img src="/partegy-logo.png" alt="Partegy" className="h-10 w-auto" />
-          </Link>
-          <nav className="hidden md:flex items-center space-x-8 text-sm font-medium text-gray-600">
-            <Link href="/#platform" className="hover:text-gray-900 transition-colors">Platform</Link>
-            <Link href="/#why-partegy" className="hover:text-gray-900 transition-colors">Why Partegy</Link>
-            <Link href="/#intelligence" className="hover:text-gray-900 transition-colors">Partnership Intelligence</Link>
-          </nav>
-          <Link
-            href="/contact"
-            className="text-white text-sm font-semibold px-5 py-2.5 rounded-lg transition-opacity hover:opacity-90"
-            style={{ backgroundColor: BRAND }}
-          >
-            Request Early Access
-          </Link>
-        </div>
-      </header>
+      <SiteHeader />
 
       <main className="max-w-6xl mx-auto px-6 sm:px-8 py-12 lg:py-16">
         {/* Breadcrumb */}
@@ -443,6 +426,16 @@ export default function PartnershipGovernancePage() {
                 </details>
               ))}
             </div>
+
+            <H2 id="related">Related resources</H2>
+            <RelatedLinks
+              links={[
+                { href: '/templates/partnership-scorecard', label: 'Free partnership scorecard template', desc: 'Score any partnership across the six dimensions.' },
+                { href: '/glossary/joint-business-plan', label: 'What is a joint business plan?' },
+                { href: '/compare/partnership-governance-vs-prm', label: 'Partnership governance vs. PRM' },
+                { href: '/glossary', label: 'Partnership glossary' },
+              ]}
+            />
           </article>
 
           {/* Table of contents */}
@@ -461,19 +454,7 @@ export default function PartnershipGovernancePage() {
         </div>
       </main>
 
-      {/* FOOTER */}
-      <footer className="bg-white border-t border-gray-100 py-12">
-        <div className="max-w-6xl mx-auto px-6 sm:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
-          <p className="text-xs text-gray-400">© 2026 Partegy, Inc.</p>
-          <div className="flex flex-wrap gap-x-8 gap-y-2 text-sm text-gray-400">
-            <Link href="/" className="hover:text-gray-600 transition-colors">Home</Link>
-            <Link href="/contact" className="hover:text-gray-600 transition-colors">Contact</Link>
-            <Link href="/privacy" className="hover:text-gray-600 transition-colors">Privacy</Link>
-            <Link href="/terms" className="hover:text-gray-600 transition-colors">Terms</Link>
-            <a href="https://www.linkedin.com/company/111967122" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 transition-colors">LinkedIn</a>
-          </div>
-        </div>
-      </footer>
+      <SiteFooter />
     </div>
   );
 }

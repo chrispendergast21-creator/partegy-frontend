@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
+import { SiteFooter } from '../../components/SiteChrome';
 import {
   Mail,
   Clock,
@@ -315,19 +316,7 @@ export default function ContactPage() {
         </div>
       </main>
 
-      {/* FOOTER */}
-      <footer className="bg-white border-t border-gray-100 py-12">
-        <div className="max-w-6xl mx-auto px-6 sm:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
-          <p className="text-xs text-gray-400">© 2026 Partegy, Inc.</p>
-          <div className="flex flex-wrap gap-x-8 gap-y-2 text-sm text-gray-400">
-            <Link href="/" className="hover:text-gray-600 transition-colors">Home</Link>
-            <Link href="/partnership-governance" className="hover:text-gray-600 transition-colors">What is partnership governance?</Link>
-            <Link href="/privacy" className="hover:text-gray-600 transition-colors">Privacy</Link>
-            <Link href="/terms" className="hover:text-gray-600 transition-colors">Terms</Link>
-            <a href="https://www.linkedin.com/company/111967122" target="_blank" rel="noopener noreferrer" className="hover:text-gray-600 transition-colors">LinkedIn</a>
-          </div>
-        </div>
-      </footer>
+      <SiteFooter />
     </div>
   );
 }

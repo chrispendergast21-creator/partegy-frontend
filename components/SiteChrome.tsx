@@ -47,6 +47,9 @@ export function SiteFooter() {
         <div className="flex flex-wrap gap-x-8 gap-y-2 text-sm text-gray-400">
           <Link href="/" className="hover:text-gray-600 transition-colors">Home</Link>
           <Link href="/partnership-governance" className="hover:text-gray-600 transition-colors">What is partnership governance?</Link>
+          <Link href="/glossary" className="hover:text-gray-600 transition-colors">Glossary</Link>
+          <Link href="/templates/partnership-scorecard" className="hover:text-gray-600 transition-colors">Scorecard template</Link>
+          <Link href="/about" className="hover:text-gray-600 transition-colors">About</Link>
           <Link href="/contact" className="hover:text-gray-600 transition-colors">Contact</Link>
           <Link href="/privacy" className="hover:text-gray-600 transition-colors">Privacy</Link>
           <Link href="/terms" className="hover:text-gray-600 transition-colors">Terms</Link>

@@ -1,10 +1,14 @@
 import type { MetadataRoute } from 'next';
-import { SITE_URL, INDEXABLE_PATHS } from '../lib/site';
+import { SITE_URL, INDEXABLE_PATHS, RESOURCE_PATHS } from '../lib/site';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return INDEXABLE_PATHS.map((path) => ({
-    url: `${SITE_URL}${path === '/' ? '' : path}`,
-    changeFrequency: path === '/' || path === '/partnership-governance' ? 'monthly' : 'yearly',
-    priority: path === '/' ? 1 : path === '/partnership-governance' ? 0.8 : path === '/contact' ? 0.7 : 0.3,
-  }));
+  return INDEXABLE_PATHS.map((path) => {
+    const isResource = RESOURCE_PATHS.includes(path);
+    return {
+      url: `${SITE_URL}${path === '/' ? '' : path}`,
+      changeFrequency: path === '/' || isResource ? 'monthly' : 'yearly',
+      priority:
+        path === '/' ? 1 : path === '/partnership-governance' ? 0.8 : isResource ? 0.7 : path === '/contact' || path === '/about' ? 0.6 : 0.3,
+    };
+  });
 }
